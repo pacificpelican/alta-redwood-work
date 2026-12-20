@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title">
+  <title id="title">CodeHype blue feather</title>
+  <defs>
+    <linearGradient id="badge" x1="10" y1="4" x2="80" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#173b59" />
+      <stop offset="1" stop-color="#0a1b30" />
+    </linearGradient>
+    <linearGradient id="blue" x1="44" y1="32" x2="56" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#56b9dd" />
+      <stop offset=".48" stop-color="#348cba" />
+      <stop offset="1" stop-color="#24628c" />
+    </linearGradient>
+    <linearGradient id="sand" x1="73" y1="29" x2="88" y2="49" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f2d5a8" />
+      <stop offset="1" stop-color="#bb895c" />
+    </linearGradient>
+    <path id="vane" d="M23 54C29 46 36 40 45 36L43 42C55 34 72 30 83 31C91 32 92 38 88 43C81 52 69 58 57 61L60 56C48 63 33 64 23 54Z" />
+    <clipPath id="vane-clip">
+      <use href="#vane" />
+    </clipPath>
+  </defs>
+  <rect x="1" y="1" width="94" height="94" rx="22" fill="url(#badge)" stroke="#2e5877" stroke-width="2" />
+  <g transform="rotate(-43 48 48)">
+    <use href="#vane" fill="url(#blue)" />
+    <g clip-path="url(#vane-clip)">
+      <path d="M45 34L39 52M57 31L50 49M69 29L61 45" fill="none" stroke="#efd5ae" stroke-width="3.5" />
+      <path d="M73 29C74 36 77 44 82 50L95 44V28Z" fill="url(#sand)" />
+      <path d="M34 54L41 62M44 52L51 60M54 49L62 56M64 45L72 53" fill="none" stroke="#8ed3ec" stroke-opacity=".54" stroke-width="1.3" />
+      <g fill="#805239">
+        <circle cx="78" cy="34" r="1" />
+        <circle cx="81" cy="39" r="1.25" />
+        <circle cx="83" cy="46" r="1" />
+        <circle cx="85" cy="35" r="1.15" />
+        <circle cx="87" cy="41" r=".9" />
+      </g>
+    </g>
+    <path d="M9 61C31 54 59 48 87 36C62 50 32 57 10 64C8 65 7 62 9 61Z" fill="#f5dfbe" />
+  </g>
+</svg>

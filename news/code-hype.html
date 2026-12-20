@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Meet CodeHype, a local-first browser editor in active development, with offline editing, a project tree, and optional Ollama assistance." />
+    <title>Introducing CodeHype, a Local-First Editor for the Web | Alta Redwood</title>
+    <link rel="icon" href="../favicon.ico" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <a class="home-link" href="../index.html">&larr; Alta Redwood home</a>
+      <main>
+        <article>
+          <header class="article-header">
+            <img class="article-logo" src="code-hype-logo.svg" alt="CodeHype logo: a blue feather with tan bands and a speckled tip" width="80" height="80" />
+            <p class="eyebrow">Alta Redwood &middot; News</p>
+            <h1>Introducing CodeHype, a Local-First Editor for the Web</h1>
+            <p class="dek">An early look at a browser-based code and text editor that works offline and offers optional AI assistance through Ollama.</p>
+            <p class="date"><time datetime="2026-12-19">December 19, 2026</time></p>
+          </header>
+          <div class="article-body">
+            <p>Alta Redwood is sharing an early preview of <strong>CodeHype</strong>, a work in progress for developers who want to open a project folder and start editing in the browser. The editor runs from a static web server with no build step, no account, and no cloud service required.</p>
+
+            <h2>A project workspace in the browser</h2>
+            <p>A folder tree and editor tabs keep project files close at hand. CodeMirror 6 provides syntax highlighting for JavaScript, TypeScript, HTML, CSS, JSON, Markdown, Python, and more. For quick notes and drafts, the built-in scratch file and any files you create under <strong>Saved in CodeHype</strong> save automatically to browser storage.</p>
+            <p>Supported Chromium browsers can save directly to a local folder on localhost or HTTPS. CodeHype checks for changes on disk before saving and refuses to overwrite a file if it detects a conflict. Browsers using the read-only folder fallback can download edited files instead.</p>
+
+            <h2>Optional AI, with edits you can review</h2>
+            <p>Connect a local Ollama server for streaming chat and inline completions. The assistant can see the active file when you send a message, but it only looks at other project files if you opt in. Suggested edits appear as proposals you can review, apply, or reject. The editor works without Ollama.</p>
+
+            <h2>An early preview, not a finished release</h2>
+            <p>CodeHype is still under active development. Everyday features such as closing tabs and renaming or deleting files from the workspace aren't available yet. The source is public on GitHub, and an ISC license is planned. If you'd like to try it, start with a small local project and share what works or where you get stuck.</p>
+
+            <div class="actions">
+              <a class="button button-primary" href="https://github.com/pacificpelican/code-hype">View CodeHype on GitHub</a>
+              <a class="button" href="https://github.com/pacificpelican/code-hype#run-locally">Read the local setup guide</a>
+            </div>
+          </div>
+        </article>
+      </main>
+      <footer>Created by <a href="https://danieljmckeown.com">Daniel McKeown</a> &middot; <a href="https://altaredwood.work">Alta Redwood</a></footer>
+    </div>
+  </body>
+</html>
